@@ -1,5 +1,7 @@
 # V-ZUG wash widgets
 
+> **Moved:** this widget now lives in [widgets/washer](https://github.com/puthuparambil-sharon/widgets/tree/main/washer). This repository is archived.
+
 Two small widgets that show the program and time left on a V-ZUG AdoraWash
 washing machine: one for the Mac desktop and one for iPhone.
 
