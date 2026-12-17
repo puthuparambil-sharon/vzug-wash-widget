@@ -58,3 +58,7 @@ Runs in the free [Scriptable](https://scriptable.app) app.
 
 The washer's status has no door reading that I could find, so the widgets can't
 tell whether the laundry has been taken out.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
